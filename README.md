@@ -22,6 +22,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), one Decemb
 |   1 | [x] | [x] | [day1.py](day1.py) |
 |   2 | [x] | [x] | [day2.py](day2.py) |
 |   3 | [x] | [x] | [day3.py](day3.py) |
+|   4 | [x] | [x] | [day4.py](day4.py) |
 
 ## House rules
 
