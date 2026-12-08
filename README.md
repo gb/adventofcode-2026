@@ -26,6 +26,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), one Decemb
 |   5 | [x] | [x] | [day5.py](day5.py) |
 |   6 | [x] | [x] | [day6.py](day6.py) |
 |   7 | [x] | [x] | [day7.py](day7.py) |
+|   8 | [x] | [x] | [day8.py](day8.py) |
 
 ## House rules
 
